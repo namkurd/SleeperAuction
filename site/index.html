@@ -1323,7 +1323,7 @@ function pqPickRow(r, showGrade){           // one row of the hover pick-list: Y
   const cells=[];
   if(showGrade){ const g=pickGradeKey(r); cells.push(el("td",{class:"g",text:g?GRADE_META[g].icon:""})); }
   cells.push(el("td",{text:String(r.season)}));
-  cells.push(el("td",{class:"nm",text:r.player}));
+  cells.push(el("td",{class:"nm",text:r.player,"data-pname":r.player,"data-pos":r.position||""}));
   cells.push(el("td",{text:fmt$(r.price)}));
   cells.push(el("td",{text:pqPriceRankTight(r)}));
   cells.push(el("td",{text:r.position+r.pos_rank}));
